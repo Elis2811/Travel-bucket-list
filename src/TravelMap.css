@@ -1,0 +1,78 @@
+
+.travel-map-section {
+  width: min(1200px, 90%);
+  margin: 45px auto;
+  animation: travelMapEnter 0.6s ease both;
+}
+
+.travel-map-heading {
+  margin-bottom: 22px;
+}
+
+.travel-map-heading h2 {
+  margin: 8px 0;
+}
+
+.travel-map-heading > p:last-child,
+.map-note {
+  color: #777;
+  line-height: 1.6;
+}
+
+.travel-map {
+  height: 500px;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.wander-map-marker {
+  background: transparent;
+  border: 0;
+}
+
+.wander-map-marker span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: white;
+  background: #315b42;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 3px 12px #0003;
+  transition: transform 0.2s ease;
+}
+
+.wander-map-marker span:hover {
+  transform: scale(1.15);
+}
+
+.map-note {
+  font-size: 12px;
+}
+
+.map-popup {
+  min-width: 120px;
+  font-family: inherit;
+}
+
+@keyframes travelMapEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 620px) {
+  .travel-map {
+    height: 380px;
+  }
+}
